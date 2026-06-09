@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="keywords" content="Cyber Security, HTML, CSS, JavaScript">
+    <meta name="description" content="Cyber Security Learning Hub">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cyber Security Learning Hub</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="new 2.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1 id="top">Cyber Security Learning Hub</h1>
+        <p class="intro">
+            Learn HTML, CSS and JavaScript interactively.
+        </p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#courses">Courses</a></li>
+
+            <li class="dropdown">
+                <a href="#">Topics</a>
+
+                <ul class="dropdown-menu">
+                    <li><a href="#html">HTML</a></li>
+                    <li><a href="#css">CSS</a></li>
+                    <li><a href="#js">JavaScript</a></li>
+                </ul>
+            </li>
+
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Section -->
+    <section id="courses">
+
+        <article id="html" class="card">
+            <h2>HTML Basics</h2>
+
+            <p>
+                HTML is used to create the structure of web pages.
+            </p>
+
+            <strong>Important Topics:</strong>
+
+            <!-- Nested List -->
+            <ol>
+                <li>HTML Structure
+                    <ul>
+                        <li>head</li>
+                        <li>body</li>
+                    </ul>
+                </li>
+
+                <li>Forms</li>
+                <li>Tables</li>
+            </ol>
+
+            <!-- Clickable Image -->
+            <a href="https://www.youtube.com" target="_blank">
+                <img src="https://via.placeholder.com/300x180"
+                    alt="Cyber Security"
+                    width="300"
+                    height="180">
+            </a>
+        </article>
+
+        <!-- CSS Card -->
+        <article id="css" class="card">
+            <h2>CSS Styling</h2>
+
+            <p>
+                CSS controls colors, layouts, spacing and animations.
+            </p>
+
+            <div class="box">
+                Hover Over Me
+            </div>
+
+            <div class="reflection-container">
+                <img src="https://via.placeholder.com/250x150"
+                    alt="Reflection Image"
+                    class="reflection-image">
+            </div>
+        </article>
+
+        <!-- JavaScript Card -->
+        <article id="js" class="card">
+            <h2>JavaScript Interaction</h2>
+
+            <p id="changeText">
+                Click the button to change this text.
+            </p>
+
+            <button onclick="changeContent()">
+                Change Text
+            </button>
+
+            <button onclick="showAlert()">
+                Show Alert
+            </button>
+
+            <button onclick="askName()">
+                Prompt
+            </button>
+
+            <button onclick="countLoop()">
+                Loop Example
+            </button>
+
+            <div id="loopResult"></div>
+        </article>
+
+    </section>
+
+    <!-- Table -->
+    <section class="table-section">
+
+        <h2>Programming Courses</h2>
+
+        <table border="1">
+
+            <caption>
+                Number of Students Enrolled
+            </caption>
+
+            <thead>
+                <tr>
+                    <th>Language</th>
+                    <th>Students</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>HTML</td>
+                    <td>120</td>
+                </tr>
+
+                <tr>
+                    <td>CSS</td>
+                    <td>90</td>
+                </tr>
+
+                <tr>
+                    <td>JavaScript</td>
+                    <td>70</td>
+                </tr>
+            </tbody>
+
+            <tfoot>
+                <tr>
+                    <td>Total</td>
+                    <td>280</td>
+                </tr>
+            </tfoot>
+
+        </table>
+
+    </section>
+
+    <!-- Form -->
+    <section class="form-section">
+
+        <h2>Register Now</h2>
+
+        <form autocomplete="on">
+
+            <label>Full Name</label><br>
+
+            <input type="text"
+                placeholder="Enter Name"
+                required
+                autofocus><br><br>
+
+            <label>Email</label><br>
+
+            <input type="email"
+                placeholder="Enter Email"
+                required><br><br>
+
+            <label>Password</label><br>
+
+            <input type="password"
+                pattern="[0-9]{8}"
+                placeholder="8 digits password"
+                required
+                autocomplete="off"><br><br>
+
+            <label>Phone</label><br>
+
+            <input type="tel"
+                pattern="00962[0-9]{9}"
+                placeholder="009627XXXXXXXX"><br><br>
+
+            <label>Birth Date</label><br>
+
+            <input type="date"><br><br>
+
+            <label>Gender</label><br>
+
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female<br><br>
+
+            <label>Skills</label><br>
+
+            <input type="checkbox"> HTML
+            <input type="checkbox"> CSS
+            <input type="checkbox"> JavaScript<br><br>
+
+            <label>Country</label><br>
+
+            <select>
+                <option>Jordan</option>
+                <option>Saudi Arabia</option>
+                <option>UAE</option>
+            </select><br><br>
+
+            <label>Comments</label><br>
+
+            <textarea rows="4" cols="40"></textarea><br><br>
+
+            <input type="submit" value="Submit">
+
+            <input type="reset" value="Reset">
+
+        </form>
+
+    </section>
+
+    <!-- Aside -->
+    <aside>
+        <h3>Quick Tips</h3>
+
+        <p>
+            Practice coding daily.
+        </p>
+    </aside>
+
+    <!-- Footer -->
+    <footer id="contact">
+
+        <p>
+            Contact Us:
+            <a href="mailto:test@email.com">
+                Send Email
+            </a>
+        </p>
+
+        <p>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-github"></i>
+        </p>
+
+        <a href="#top">
+            Back To Top
+        </a>
+
+    </footer>
+
+    <!-- External JS -->
+    <script src="new 2.js"></script>
+	
+
+</body>
+
+</html>
